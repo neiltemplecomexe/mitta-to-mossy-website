@@ -264,6 +264,7 @@ a:hover { color: var(--sky-hover); }
 .footer-inner img { height: 44px; width: auto; }
 .footer-inner a { color: #fff; }
 .footer-details { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.footer-note { flex-basis: 100%; margin: 0; padding-top: 16px; border-top: 1px solid rgba(191, 227, 215, 0.25); font-size: 14px; }
 
 /* Simple pages (thanks, 404) */
 .simple-page { min-height: 60vh; display: flex; align-items: center; }
