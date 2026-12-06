@@ -1,0 +1,11 @@
+{
+  "name": "Mitta to Mossy Lawn and Home Services",
+  "short_name": "Mitta to Mossy",
+  "icons": [
+    { "src": "/images/logo/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/images/logo/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#1F5E52",
+  "background_color": "#F5F7F6",
+  "display": "browser"
+}
